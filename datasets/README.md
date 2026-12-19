@@ -15,3 +15,4 @@ For daylight evaluation, one covariate name must contain `total solar irradiance
 The loader standardizes the covariates with training-only statistics and places power divided by installed capacity in the last history channel. Do not supply already-standardized power or capacity factors as raw `OT`. Extra columns such as humidity would change the input channel count; remove them explicitly if they are not part of the five-feature protocol. `--capacity` must be supplied for a custom station whose capacity differs from the selected station default.
 
 Names for the experiment grid are `solar_station_1.csv` through `solar_station_4.csv`. The training program records each input file hash and its actual covariate order. Raw station CSV files are excluded by `.gitignore` under this directory.
+
