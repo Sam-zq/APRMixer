@@ -8,7 +8,7 @@
 "S1","DLinear","16","2021","10","10","plots/station1_4h.pdf"
 "S1","DLinear","16","2022","10","10","plots/station1_4h.pdf"
 "S1","DLinear","16","2023","10","10","plots/station1_4h.pdf"
-"S1","PatchTST","16","2021","0","","plots/station1_4h.pdf"
+"S1","PatchTST","16","2021","9","6","plots/station1_4h.pdf"
 "S1","PatchTST","16","2022","8","5","plots/station1_4h.pdf"
 "S1","PatchTST","16","2023","8","5","plots/station1_4h.pdf"
 "S1","TimeMixer","16","2021","10","9","plots/station1_4h.pdf"
