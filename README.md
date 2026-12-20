@@ -93,10 +93,9 @@ The [learning-curves directory](learning-curves/README.md) contains the archived
 | --- | --- |
 | [Curve index](learning-curves/README.md) | 12 PDF plots grouped by station and horizon, with eight neural models and three seeds per plot |
 | [Run inventory](learning-curves/inventory.csv) | All 288 neural runs, including the available epoch counts and selected epochs |
-| [Epoch histories](learning-curves/curves.csv) | Training and validation MSE for the 287 runs with archived histories |
+| [Epoch histories](learning-curves/curves.csv) | Training and validation MSE for all 288 runs (287 original histories and one rerun) |
 | [Candidate scores](learning-curves/candidate_scores.csv) | Validation MSE for 60 ETS and SARIMA candidate fits, not optimizer iteration traces |
 
-For PatchTST at Station 1, 4 h, seed 2021, only test results were retained. The missing training history is marked in the plot and inventory; it was not reconstructed.
 
 The accompanying supplementary material reports the learning curves for Station 4 and [DKASC Site 10](https://dkasolarcentre.com.au/source/alice-springs/dka-m7-a-phase) in Figures S1–S8. The DKASC experiment used separate site-specific preprocessing and training. The four-station launcher does not run that experiment.
 
