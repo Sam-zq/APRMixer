@@ -87,17 +87,14 @@ Each run saves its configuration, environment, epoch history, checkpoint, valida
 
 ## Learning curves and model selection
 
-The [learning-curves directory](learning-curves/README.md) contains the archived comparison results for **Stations 1–3**. These records are separate from the 48-run APRMixer command above.
+The [learning-curves directory](learning-curves/README.md) contains 20 plots of training and validation MSE for 480 neural runs and 100 ETS and SARIMA validation scores. These records are separate from the 48-run APRMixer command above.
 
-| File | Contents |
-| --- | --- |
-| [Curve index](learning-curves/README.md) | 12 PDF plots grouped by station and horizon, with eight neural models and three seeds per plot |
-| [Run inventory](learning-curves/inventory.csv) | All 288 neural runs, including the available epoch counts and selected epochs |
-| [Epoch histories](learning-curves/curves.csv) | Training and validation MSE for all 288 runs (287 original histories and one rerun) |
-| [Candidate scores](learning-curves/candidate_scores.csv) | Validation MSE for 60 ETS and SARIMA candidate fits, not optimizer iteration traces |
+| Sites | Epoch-level plots | Neural runs | ETS and SARIMA scores |
+| --- | --- | --- | --- |
+| [Stations 1–3](learning-curves/README.md) | 12 | [288](learning-curves/inventory.csv) ([histories](learning-curves/curves.csv); one rerun) | [60](learning-curves/candidate_scores.csv) |
+| [Station 4 and DKASC Site 10](learning-curves/station4-dkasc/README.md) | 8 | [192](learning-curves/station4-dkasc/inventory.csv) ([histories](learning-curves/station4-dkasc/curves.csv)) | [40](learning-curves/station4-dkasc/candidate_scores.csv) |
 
-
-The accompanying supplementary material reports the learning curves for Station 4 and [DKASC Site 10](https://dkasolarcentre.com.au/source/alice-springs/dka-m7-a-phase) in Figures S1–S8. The DKASC experiment used separate site-specific preprocessing and training. The four-station launcher does not run that experiment.
+[Figure 7 and iteration data](learning-curves/station4-dkasc/README.md#iteration-traces) show diagnostic reruns, not replacements for the original results. [DKASC Site 10](https://dkasolarcentre.com.au/source/alice-springs/dka-m7-a-phase) used separate preprocessing and training; the four-station launcher does not run that experiment. See [test results by horizon](learning-curves/station4-dkasc/results.md).
 
 ## Implementation and reproducibility
 
